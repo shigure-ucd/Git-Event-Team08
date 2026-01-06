@@ -2,7 +2,7 @@ def main():
     while True:
         print("選択してください：")
         print("1: ポテ吉１_1")
-        print("2: 選択肢2")
+        print("2: 練習中")
         print("3: 選択肢3")
         print("q: 終了")
 
